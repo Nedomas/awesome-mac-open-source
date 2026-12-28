@@ -2886,12 +2886,6 @@
     "description": "Markdown editor that formats as you type and keeps your files as plain .md, with math, Mermaid diagrams, and PDF and Word export"
   },
   {
-    "name": "Pilion",
-    "repo": "echoVic/pilion-browser",
-    "category": "browsers",
-    "description": "Open-source browser that lets Claude Code, Codex and other ACP agents drive your signed-in tabs over MCP, with approvals and one-click takeover"
-  },
-  {
     "name": "Pinstill",
     "repo": "echoVic/Pinstill",
     "category": "images",
@@ -3394,6 +3388,12 @@
     "repo": "flameshot-org/flameshot",
     "category": "images",
     "description": "Powerful yet simple to use screenshot software"
+  },
+  {
+    "name": "Flectar Mail",
+    "repo": "flectar/mail",
+    "category": "email",
+    "description": "Lightweight, native email, calendar and contacts client for Gmail, Outlook, Microsoft 365 and any IMAP, POP3 or JMAP service. Written in Rust, it renders email without a WebView and uses about 20 MB of private memory at idle"
   },
   {
     "name": "Flickbar",
@@ -9151,19 +9151,19 @@
   },
   {
     "name": "CoPanda",
-    "repo": "rgdevment/CopyPaste",
+    "repo": "rgment-dev/CoPanda",
     "category": "productivity",
     "description": "Clipboard manager with a searchable local history, no account and no telemetry"
   },
   {
     "name": "LinkUnbound",
-    "repo": "rgdevment/LinkUnbound",
+    "repo": "rgment-dev/Tabear",
     "category": "productivity",
     "description": "Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from"
   },
   {
     "name": "Tisty",
-    "repo": "rgdevment/Tisty",
+    "repo": "rgment-dev/Tisty",
     "category": "notes",
     "description": "Local-first workspace for plain Markdown notes, documents and tasks, with optional encrypted sync and a local MCP server"
   },
@@ -10069,7 +10069,7 @@
   },
   {
     "name": "Prism",
-    "repo": "soma-intelligence/karla-health",
+    "repo": "soma-intelligence/gaal-health",
     "category": "developer",
     "description": "Health app that reads Apple Health and computes daily sleep, recovery, strain, stress, and energy scores on device"
   },
@@ -12328,6 +12328,12 @@
     "repo": "zhongyi-tong/electronic-wechat",
     "category": "communication",
     "description": "Better WeChat on macOS and Linux"
+  },
+  {
+    "name": "AutoClip",
+    "repo": "zhouxiaoka/autoclip",
+    "category": "video",
+    "description": "Local-first open-source AI video clipper (Desktop, CLI & MCP) that turns long podcasts, lectures, and streams into short clips with captions, covers, and native NLE timeline export"
   },
   {
     "name": "Specht",
