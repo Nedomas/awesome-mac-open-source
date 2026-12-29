@@ -8838,6 +8838,12 @@
     "description": "A free and open-source emulator and virtualizer that can perform hardware virtualization"
   },
   {
+    "name": "Defi",
+    "repo": "qeude/Defi",
+    "category": "windows",
+    "description": "Scrolling window manager that arranges windows in columns on a strip, inspired by Niri"
+  },
+  {
     "name": "KuroCat",
     "repo": "qianyiai/KuroCat",
     "category": "ai",
@@ -12430,11 +12436,5 @@
     "repo": "zzunkie/yardlet",
     "category": "ai",
     "description": "Open-source app for running Codex, Claude Code and other coding agent CLIs side by side in one window, using each agent's own sign-in and session history"
-  },
-  {
-    "name": "Defi",
-    "repo": "qeude/Defi",
-    "category": "windows",
-    "description": "Scrolling window manager that arranges windows in columns on a strip, inspired by Niri"
   }
 ]
